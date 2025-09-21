@@ -1,0 +1,64 @@
+2025-08-06 19:19:12,590 - INFO - === MODEL DEĞERLENDİRME BAŞLADI ===
+2025-08-06 19:19:12,749 - INFO - Linear Regression | Log RMSE: 0.4219 | Real RMSE: 18,675,987 | R2: -2.4987 | Accuracy: %-249.87
+2025-08-06 19:19:18,783 - INFO - Random Forest | Log RMSE: 0.2820 | Real RMSE: 3,781,051 | R2: 0.8566 | Accuracy: %85.66
+2025-08-06 19:19:18,972 - INFO - XGBoost | Log RMSE: 0.2848 | Real RMSE: 3,929,854 | R2: 0.8451 | Accuracy: %84.51
+2025-08-06 19:19:19,119 - INFO - LightGBM | Log RMSE: 0.2856 | Real RMSE: 3,943,236 | R2: 0.8440 | Accuracy: %84.40
+2025-08-06 19:19:19,623 - INFO - Cat Boost | Log RMSE: 0.3124 | Real RMSE: 4,415,667 | R2: 0.8044 | Accuracy: %80.44
+2025-08-06 19:19:19,903 - INFO - KNN Regressor | Log RMSE: 0.3062 | Real RMSE: 4,044,907 | R2: 0.8359 | Accuracy: %83.59
+2025-08-06 19:19:22,028 - INFO - Gradient Boosting | Log RMSE: 0.3260 | Real RMSE: 4,576,716 | R2: 0.7899 | Accuracy: %78.99
+2025-08-06 19:19:25,963 - INFO - AdaBoost | Log RMSE: 0.5264 | Real RMSE: 8,789,684 | R2: 0.2250 | Accuracy: %22.50
+2025-08-06 19:19:26,333 - INFO - HistGradientBoosting | Log RMSE: 0.2882 | Real RMSE: 3,985,573 | R2: 0.8407 | Accuracy: %84.07
+2025-08-06 19:19:26,357 - INFO - ElasticNet | Log RMSE: 0.4512 | Real RMSE: 16,545,782 | R2: -1.7461 | Accuracy: %-174.61
+2025-08-06 19:20:17,175 - INFO - === MODEL DEĞERLENDİRME BAŞLADI ===
+2025-08-06 19:20:17,343 - INFO - Linear Regression | Log RMSE: 0.4219 | Real RMSE: 18,675,987 | R2: -2.4987 | Accuracy: %-249.87
+2025-08-06 19:20:23,125 - INFO - Random Forest | Log RMSE: 0.2820 | Real RMSE: 3,781,051 | R2: 0.8566 | Accuracy: %85.66
+2025-08-06 19:20:23,293 - INFO - XGBoost | Log RMSE: 0.2848 | Real RMSE: 3,929,854 | R2: 0.8451 | Accuracy: %84.51
+2025-08-06 19:20:23,413 - INFO - LightGBM | Log RMSE: 0.2856 | Real RMSE: 3,943,236 | R2: 0.8440 | Accuracy: %84.40
+2025-08-06 19:20:23,833 - INFO - Cat Boost | Log RMSE: 0.3124 | Real RMSE: 4,415,667 | R2: 0.8044 | Accuracy: %80.44
+2025-08-06 19:20:24,065 - INFO - KNN Regressor | Log RMSE: 0.3062 | Real RMSE: 4,044,907 | R2: 0.8359 | Accuracy: %83.59
+2025-08-06 19:20:26,068 - INFO - Gradient Boosting | Log RMSE: 0.3260 | Real RMSE: 4,576,716 | R2: 0.7899 | Accuracy: %78.99
+2025-08-06 19:20:29,633 - INFO - AdaBoost | Log RMSE: 0.5264 | Real RMSE: 8,789,684 | R2: 0.2250 | Accuracy: %22.50
+2025-08-06 19:20:30,016 - INFO - HistGradientBoosting | Log RMSE: 0.2882 | Real RMSE: 3,985,573 | R2: 0.8407 | Accuracy: %84.07
+2025-08-06 19:20:30,053 - INFO - ElasticNet | Log RMSE: 0.4512 | Real RMSE: 16,545,782 | R2: -1.7461 | Accuracy: %-174.61
+2025-08-06 19:22:53,177 - INFO - Random Forest (Optimized) | Log RMSE: 0.2742 | Real RMSE: 3,743,203 | R2: 0.8595 | Accuracy: %85.95
+2025-08-06 19:22:53,177 - INFO - Random Forest Optimized En İyi Parametreler: {'max_depth': 20, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'min_samples_split': 10, 'n_estimators': 100}
+2025-08-06 19:26:38,673 - INFO - === MODEL DEĞERLENDİRME BAŞLADI ===
+2025-08-06 19:26:38,823 - INFO - Linear Regression | Log RMSE: 0.4219 | Real RMSE: 18,675,987 | R2: -2.4987 | Accuracy: %-249.87
+2025-08-06 19:26:44,558 - INFO - Random Forest | Log RMSE: 0.2820 | Real RMSE: 3,781,051 | R2: 0.8566 | Accuracy: %85.66
+2025-08-06 19:26:44,718 - INFO - XGBoost | Log RMSE: 0.2848 | Real RMSE: 3,929,854 | R2: 0.8451 | Accuracy: %84.51
+2025-08-06 19:26:44,833 - INFO - LightGBM | Log RMSE: 0.2856 | Real RMSE: 3,943,236 | R2: 0.8440 | Accuracy: %84.40
+2025-08-06 19:26:45,253 - INFO - Cat Boost | Log RMSE: 0.3124 | Real RMSE: 4,415,667 | R2: 0.8044 | Accuracy: %80.44
+2025-08-06 19:26:45,493 - INFO - KNN Regressor | Log RMSE: 0.3062 | Real RMSE: 4,044,907 | R2: 0.8359 | Accuracy: %83.59
+2025-08-06 19:26:47,527 - INFO - Gradient Boosting | Log RMSE: 0.3260 | Real RMSE: 4,576,716 | R2: 0.7899 | Accuracy: %78.99
+2025-08-06 19:26:51,059 - INFO - AdaBoost | Log RMSE: 0.5264 | Real RMSE: 8,789,684 | R2: 0.2250 | Accuracy: %22.50
+2025-08-06 19:26:51,443 - INFO - HistGradientBoosting | Log RMSE: 0.2882 | Real RMSE: 3,985,573 | R2: 0.8407 | Accuracy: %84.07
+2025-08-06 19:26:51,473 - INFO - ElasticNet | Log RMSE: 0.4512 | Real RMSE: 16,545,782 | R2: -1.7461 | Accuracy: %-174.61
+2025-08-06 19:26:51,473 - INFO - === MODEL DEĞERLENDİRME TAMAMLANDI ===
+2025-08-06 19:31:26,089 - INFO - Random Forest (Optimized) | Log RMSE: 0.2742 | Real RMSE: 3,743,203 | R2: 0.8595 | Accuracy: %85.95
+2025-08-06 19:31:26,089 - INFO - Random Forest Optimized En İyi Parametreler: {'max_depth': 20, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'min_samples_split': 10, 'n_estimators': 100}
+2025-08-06 19:31:26,089 - INFO - === MODEL DEĞERLENDİRME TAMAMLANDI ===
+2025-08-06 19:58:48,245 - INFO - === MODEL DEĞERLENDİRME BAŞLADI ===
+2025-08-06 19:59:02,664 - INFO - XGBoost (Optimized) | Log RMSE: 0.2752 | Real RMSE: 3,730,115 | R2: 0.8604 | Accuracy: %86.04
+2025-08-06 19:59:02,664 - INFO - XGBoost Optimized En İyi Parametreler: {'colsample_bytree': 1.0, 'klearning_rate': 0.01, 'max_depth': 7, 'n_estimators': 100, 'subsample': 1.0}
+2025-08-06 19:59:02,664 - INFO - === MODEL DEĞERLENDİRME TAMAMLANDI ===
+2025-08-06 21:50:57,501 - INFO - === MODEL DEĞERLENDİRME BAŞLADI ===
+2025-08-06 21:52:02,361 - INFO - LightGBM (Optimized) | Log RMSE: 0.2787 | Real RMSE: 3,793,664 | R2: 0.8556 | Accuracy: %85.56
+2025-08-06 21:52:02,361 - INFO - LightGBM Optimized En İyi Parametreler: {'colsample_bytree': 0.8, 'learning_rate': 0.1, 'max_depth': 7, 'n_estimators': 200, 'num_leaves': 50, 'subsample': 0.8}
+2025-08-06 21:52:02,361 - INFO - === MODEL DEĞERLENDİRME TAMAMLANDI ===
+2025-08-06 21:59:14,183 - INFO - === MODEL DEĞERLENDİRME BAŞLADI ===
+2025-08-06 22:04:44,898 - INFO - LightGBM (Optimized) | Log RMSE: 0.2737 | Real RMSE: 3,702,649 | R2: 0.8625 | Accuracy: %86.25
+2025-08-06 22:04:44,898 - INFO - LightGBM Optimized En İyi Parametreler: {'colsample_bytree': 0.8, 'learning_rate': 0.1, 'max_depth': 11, 'n_estimators': 200, 'num_leaves': 75, 'subsample': 0.8}
+2025-08-06 22:04:44,898 - INFO - === MODEL DEĞERLENDİRME TAMAMLANDI ===
+2025-08-06 23:10:21,557 - INFO - Stacking Model (RF + XGB + LGBM) | Log RMSE: 0.2696 | Real RMSE: 3,656,178 | R2: 0.8659 | Accuracy: %86.59
+2025-08-07 00:07:45,460 - INFO - XGBoost (Optuna) | Log RMSE: 0.2738 | Real RMSE: 3,704,132 | R2: 0.8624 | Accuracy: %86.24
+2025-08-07 00:07:45,460 - INFO - XGBoost Optuna En İyi Parametreler: {'n_estimators': 124, 'max_depth': 8, 'learning_rate': 0.24131285551310097, 'subsample': 0.9965372057694329, 'colsample_bytree': 0.8702567467374172, 'gamma': 0.001200056645328039, 'reg_alpha': 2.8224011495229817, 'reg_lambda': 0.5461521053901809}
+2025-08-07 00:10:13,385 - INFO - LightGBM (Optuna) | Log RMSE: 0.2712 | Real RMSE: 3,665,442 | R2: 0.8652 | Accuracy: %86.52
+2025-08-07 00:10:13,385 - INFO - LightGBM Optuna En İyi Parametreler: {'n_estimators': 314, 'learning_rate': 0.11400040182467785, 'max_depth': 12, 'num_leaves': 84, 'subsample': 0.6160794675680477, 'colsample_bytree': 0.8082388930166162, 'reg_alpha': 0.8459635045099339, 'reg_lambda': 1.075591461367918}
+2025-08-07 00:18:20,352 - INFO - XGBoost (Optuna) | Log RMSE: 0.2742 | Real RMSE: 3,727,816 | R2: 0.8606 | Accuracy: %86.06
+2025-08-07 00:18:20,352 - INFO - XGBoost Optuna En İyi Parametreler: {'n_estimators': 125, 'max_depth': 13, 'learning_rate': 0.13594218640947886, 'subsample': 0.7179940166721844, 'colsample_bytree': 0.9051285562400386, 'gamma': 0.006787142791355682, 'reg_alpha': 4.119377389804431, 'reg_lambda': 2.0905014297258497}
+2025-08-07 00:20:22,618 - INFO - LightGBM (Optuna) | Log RMSE: 0.2725 | Real RMSE: 3,676,084 | R2: 0.8644 | Accuracy: %86.44
+2025-08-07 00:20:22,618 - INFO - LightGBM Optuna En İyi Parametreler: {'n_estimators': 348, 'learning_rate': 0.2584996728497636, 'max_depth': 10, 'num_leaves': 56, 'subsample': 0.6848553214618813, 'colsample_bytree': 0.8145135287632558, 'reg_alpha': 1.4284356909483211, 'reg_lambda': 4.256340454540693}
+2025-08-07 00:21:55,751 - INFO - RandomForest (Optuna) | Log RMSE: 0.2731 | Real RMSE: 3,738,789 | R2: 0.8598 | Accuracy: %85.98
+2025-08-07 00:21:55,751 - INFO - RandomForest Optuna En İyi Parametreler: {'n_estimators': 261, 'max_depth': 17, 'min_samples_split': 7, 'min_samples_leaf': 1, 'max_features': 'sqrt'}
+2025-08-07 00:33:35,046 - INFO - === MODEL DEĞERLENDİRME BAŞLADI ===
+2025-08-07 00:33:35,233 - INFO - Linear Regression | Log RMSE: 0.4219 | Real RMSE: 18,675,987 | R2: -2.4987 | Accuracy: %-249.87

@@ -1,0 +1,49 @@
+2025-08-08 16:48:57,795 - INFO - === MODEL DEĞERLENDİRME BAŞLADI ===
+2025-08-08 16:48:58,258 - INFO - Linear Regression | Log RMSE: 0.4219 | Real RMSE: 18,675,987 | R2: -2.4987 | Accuracy: %-249.87
+2025-08-08 16:48:58,263 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 1 satır
+2025-08-08 16:49:03,961 - INFO - Random Forest | Log RMSE: 0.2820 | Real RMSE: 3,781,051 | R2: 0.8566 | Accuracy: %85.66
+2025-08-08 16:49:03,963 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 2 satır
+2025-08-08 16:49:05,405 - INFO - XGBoost | Log RMSE: 0.2848 | Real RMSE: 3,929,854 | R2: 0.8451 | Accuracy: %84.51
+2025-08-08 16:49:05,406 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 3 satır
+2025-08-08 16:49:05,645 - INFO - LightGBM | Log RMSE: 0.2856 | Real RMSE: 3,943,236 | R2: 0.8440 | Accuracy: %84.40
+2025-08-08 16:49:05,648 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 4 satır
+2025-08-08 16:49:06,239 - INFO - Cat Boost | Log RMSE: 0.3124 | Real RMSE: 4,415,667 | R2: 0.8044 | Accuracy: %80.44
+2025-08-08 16:49:06,311 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 5 satır
+2025-08-08 16:49:06,552 - INFO - KNN Regressor | Log RMSE: 0.3062 | Real RMSE: 4,044,907 | R2: 0.8359 | Accuracy: %83.59
+2025-08-08 16:49:06,554 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 6 satır
+2025-08-08 16:49:08,569 - INFO - Gradient Boosting | Log RMSE: 0.3260 | Real RMSE: 4,576,716 | R2: 0.7899 | Accuracy: %78.99
+2025-08-08 16:49:08,571 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 7 satır
+2025-08-08 16:49:12,077 - INFO - AdaBoost | Log RMSE: 0.5264 | Real RMSE: 8,789,684 | R2: 0.2250 | Accuracy: %22.50
+2025-08-08 16:49:12,078 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 8 satır
+2025-08-08 16:49:12,445 - INFO - HistGradientBoosting | Log RMSE: 0.2882 | Real RMSE: 3,985,573 | R2: 0.8407 | Accuracy: %84.07
+2025-08-08 16:49:12,447 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 9 satır
+2025-08-08 16:49:12,490 - INFO - ElasticNet | Log RMSE: 0.4512 | Real RMSE: 16,545,782 | R2: -1.7461 | Accuracy: %-174.61
+2025-08-08 16:49:12,492 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 10 satır
+2025-08-08 16:49:12,507 - INFO - === MODEL DEĞERLENDİRME TAMAMLANDI ===
+2025-08-08 16:49:12,507 - INFO - === MODEL DEĞERLENDİRME BAŞLADI ===
+2025-08-08 16:53:27,634 - INFO - Random Forest (Optimized) | Log RMSE: 0.2742 | Real RMSE: 3,743,203 | R2: 0.8595 | Accuracy: %85.95
+2025-08-08 16:53:27,636 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 11 satır
+2025-08-08 16:53:27,636 - INFO - Random Forest Optimized En İyi Parametreler: {'max_depth': 20, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'min_samples_split': 10, 'n_estimators': 100}
+2025-08-08 16:53:27,636 - INFO - === MODEL DEĞERLENDİRME TAMAMLANDI ===
+2025-08-08 16:53:27,636 - INFO - === MODEL DEĞERLENDİRME BAŞLADI ===
+2025-08-08 16:53:45,500 - INFO - XGBoost (Optimized) | Log RMSE: 0.2738 | Real RMSE: 3,721,975 | R2: 0.8610 | Accuracy: %86.10
+2025-08-08 16:53:45,503 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 12 satır
+2025-08-08 16:53:45,503 - INFO - XGBoost Optimized En İyi Parametreler: {'colsample_bytree': 0.8, 'learning_rate': 0.1, 'max_depth': 7, 'n_estimators': 200, 'subsample': 0.8}
+2025-08-08 16:53:45,503 - INFO - === MODEL DEĞERLENDİRME TAMAMLANDI ===
+2025-08-08 16:53:45,503 - INFO - === MODEL DEĞERLENDİRME BAŞLADI ===
+2025-08-08 17:01:19,792 - INFO - LightGBM (Optimized) | Log RMSE: 0.2737 | Real RMSE: 3,702,649 | R2: 0.8625 | Accuracy: %86.25
+2025-08-08 17:01:19,796 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 13 satır
+2025-08-08 17:01:19,797 - INFO - LightGBM Optimized En İyi Parametreler: {'colsample_bytree': 0.8, 'learning_rate': 0.1, 'max_depth': 11, 'n_estimators': 200, 'num_leaves': 75, 'subsample': 0.8}
+2025-08-08 17:01:19,797 - INFO - === MODEL DEĞERLENDİRME TAMAMLANDI ===
+2025-08-08 17:01:29,333 - INFO - Stacking Model (RF + XGB + LGBM) | Log RMSE: 0.2701 | Real RMSE: 3,664,466 | R2: 0.8653 | Accuracy: %86.53
+2025-08-08 17:01:29,338 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 14 satır
+2025-08-08 17:02:37,143 - INFO - XGBoost (Optuna) | Log RMSE: 0.2721 | Real RMSE: 3,687,558 | R2: 0.8636 | Accuracy: %86.36
+2025-08-08 17:02:37,157 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 15 satır
+2025-08-08 17:02:37,157 - INFO - XGBoost Optuna En İyi Parametreler: {'n_estimators': 425, 'max_depth': 10, 'learning_rate': 0.06751885813201428, 'subsample': 0.7087374389804337, 'colsample_bytree': 0.9164725209683507, 'gamma': 0.009427813965936394, 'reg_alpha': 2.833222502085791, 'reg_lambda': 4.63154166618237}
+2025-08-08 17:05:29,226 - INFO - LightGBM (Optuna) | Log RMSE: 0.2713 | Real RMSE: 3,664,234 | R2: 0.8653 | Accuracy: %86.53
+2025-08-08 17:05:29,229 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 16 satır
+2025-08-08 17:05:29,230 - INFO - LightGBM Optuna En İyi Parametreler: {'n_estimators': 459, 'learning_rate': 0.12043529502657317, 'max_depth': 10, 'num_leaves': 54, 'subsample': 0.7501806487238583, 'colsample_bytree': 0.9239123140360055, 'reg_alpha': 0.7365255784670344, 'reg_lambda': 1.7812055813598098}
+2025-08-08 17:08:15,706 - INFO - RandomForest (Optuna) | Log RMSE: 0.2734 | Real RMSE: 3,743,355 | R2: 0.8594 | Accuracy: %85.94
+2025-08-08 17:08:15,720 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 17 satır
+2025-08-08 17:08:15,721 - INFO - RandomForest Optuna En İyi Parametreler: {'n_estimators': 500, 'max_depth': 16, 'min_samples_split': 6, 'min_samples_leaf': 1, 'max_features': 'log2'}
+2025-08-08 17:08:15,725 - INFO - Sonuçlar CSV dosyasına yazıldı: model_result_summary_2025-08-08_16-48-57.csv | 17 satır
