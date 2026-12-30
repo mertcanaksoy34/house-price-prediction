@@ -45,10 +45,10 @@ For a fresh verification, choose a new ignored work path and reuse the verified 
 
 `python -B -m unittest discover -s tests` uses synthetic fixtures for manifest tests and runs without the CSV or real manifest.
 
-## Resolution outcome
+## Initial manifest validation findings
 
 The split gate passed. Both environments reproduced the original split ID and all 43,566 row assignments, including the ordered training and validation indexes in each fold.
 
-The preprocessing gate stopped the replay. The linear pipeline's `StandardScaler.n_samples_seen_` has the same scalar value in every fold and is `int64` in scikit-learn 1.7.1 and `float64` in 1.10.0. All 147 other feature arrays matched exactly, including the scaler means, variances and scales, categorical vocabularies and CSR arrays. The dense signatures, synthetic checks and all three development target transformation arrays also matched exactly. A complete, unweighted synthetic input reproduced the sample-count type change. The original comparator requires matching dtypes before applying floating-point tolerances.
+During the initial manifest validation, the preprocessing gate stopped the replay. The linear pipeline's `StandardScaler.n_samples_seen_` has the same scalar value in every fold and is `int64` in scikit-learn 1.7.1 and `float64` in 1.10.0. All 147 other feature arrays matched exactly, including the scaler means, variances and scales, categorical vocabularies and CSR arrays. The dense signatures, synthetic checks and all three development target transformation arrays also matched exactly. A complete, unweighted synthetic input reproduced the sample-count type change. The original comparator requires matching dtypes before applying floating-point tolerances.
 
-No four-model replay or candidate OOF comparison ran in the resolution. The prior approved OOF scores are archived references. The historical proposal stays in place. The review needs an explicit decision on whether to accept equivalent sample-count values across the two dtypes while continuing to require exact shape and integer-valued counts and keeping all other checks and tolerances in force.
+The initial run stopped before model replay. The resolved preflight accepted the int64–float64 difference only for the five unweighted sample counters, with exact scalar shape and integer counts. The other checks and tolerances stayed in force. Preprocessing and all four model comparisons subsequently passed. [Resolved environment proposal](../config/final_candidate_environment_proposal_v2.json) · [Final holdout evaluation](final_holdout_evaluation.md).
