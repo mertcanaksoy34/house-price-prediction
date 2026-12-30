@@ -1,0 +1,7 @@
+**
+!Dockerfile
+!requirements-inference.txt
+!src/
+!src/api.py
+!src/inference.py
+!src/preprocessing.py

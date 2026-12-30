@@ -1,0 +1,42 @@
+# Phase 05B proposal. CPython 3.13.18, Windows x86-64.
+# Runtime, four-configuration replay, and the existing test suite.
+catboost==1.2.10
+numpy==2.2.6
+pandas==2.3.1
+scikit-learn==1.10.0
+scipy==1.18.1
+threadpoolctl==3.8.0
+xgboost-cpu==3.3.0
+
+# Validation/tooling only. The candidate is never tuned during preflight.
+optuna==4.8.0
+pip==26.3.1
+
+# Resolved dependencies. Prior versions are retained where compatible.
+alembic==1.20.1
+cloudpickle==3.1.3
+colorama==0.4.6
+colorlog==6.12.0
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+graphviz==0.21
+joblib==1.6.0
+kiwisolver==1.5.1
+mako==1.4.3
+markupsafe==3.0.4
+matplotlib==3.10.5
+narwhals==2.31.0
+packaging==26.4
+# Required by Matplotlib. CVE-2026-137940 remains open.
+pillow==13.0.0
+plotly==7.3.0
+pyparsing==3.3.4
+python-dateutil==4.0.0
+pytz==2026.6
+pyyaml==6.0.5
+six==1.17.0
+sqlalchemy==2.1.10
+tqdm==4.70.2
+typing-extensions==4.16.0
+tzdata==2026.6

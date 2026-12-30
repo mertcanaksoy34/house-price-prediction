@@ -1,0 +1,34 @@
+{
+  "protocol_version": "phase05b-final-v1",
+  "head": "8959df55e356c3f97b32906fbeddf162077b76bd",
+  "candidate_id": "catboost-optimized",
+  "candidate_sha256": "b1cda2f74371062196f375a84532aa84d37ed747346a6d0a34b2d47af371829b",
+  "environment_proposal_fingerprint": "5fb3416ef40d3a3bc9e407e5a8c5e5eae15066310c45c08b89b5bf6c630269f7",
+  "environment_fingerprint": "8ce65062a3a0f724594819ed485a09483ad96c53341d74fb921ef7df645d42fa",
+  "manifest_sha256": "43b03a0d2cc7997334620e058c6886ab99e9e9817be91653dff91a294451835c",
+  "historical_split_records_sha256": "6e5cbc0b1f7296b816a899a35cf0bb791e6fd9d682fb975b01f582c92a561bfd",
+  "split_id": "group-holdout-v1-9d6d76f971fd588e3fe3cf55ef2b4130d676430ca401ce1bdc247c1d65874476",
+  "dataset_sha256": "ec39691461232eefd60cf32e3b72db166eb08cedebd0fbf8b748dc05d1b54ba8",
+  "preflight_review_sha256": "843d38d3ab6fdfe23fbad39b5c30be98691e0605ddc7eaf50da8bd452fe0b9e8",
+  "approved_plan_sha256": {
+    "docs/phase05b_evaluation_plan.md": "319171402e0d4dd73ef8e13174316728d535a61ea0549a34699b8e13c90b760a",
+    "docs/phase05b_evaluation_plan_v2.md": "f1d107f15be7a73891c0cb34866aaa4b9e1975b1341f57c791e5a027df7843a6"
+  },
+  "partitions": {
+    "development": [34634, 17366],
+    "holdout": [8932, 4342]
+  },
+  "total_rows": 43566,
+  "total_groups": 21708,
+  "primary_metric": "mae",
+  "baseline_ids": ["E01", "E02"],
+  "max_attempts": 1,
+  "pillow_risk_acceptance": {
+    "advisory": "GHSA-rr9w-vmjp-9cg9",
+    "cve": "CVE-2026-137940",
+    "installed_version": "13.0.0",
+    "scope": "One isolated local holdout evaluation on the verified CSV.",
+    "restrictions": ["No untrusted images", "No ImageMath", "No notebook rendering", "No public deployment"],
+    "includes_future_deployment": false
+  }
+}

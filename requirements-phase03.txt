@@ -1,0 +1,3 @@
+# Reuse Phase 02 pins and declare the sparse matrix dependency explicitly.
+-r requirements-phase02.txt
+scipy==1.18.1

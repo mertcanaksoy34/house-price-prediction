@@ -1,0 +1,3 @@
+# Keep the approved CPU model and preprocessing versions.
+-r requirements-phase04.txt
+optuna==4.8.0

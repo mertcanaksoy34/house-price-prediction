@@ -1,0 +1,15 @@
+-r requirements-inference.txt
+# Phase 06 tests, including the historical benchmark and optimization fixtures.
+alembic==1.20.1
+certifi==2026.11.20
+colorama==0.4.6
+colorlog==6.12.0
+httpcore==1.0.9
+httpx==0.28.1
+mako==1.4.3
+markupsafe==3.0.4
+optuna==4.8.0
+pyyaml==6.0.5
+sqlalchemy==2.1.10
+tqdm==4.70.2
+xgboost-cpu==3.3.0

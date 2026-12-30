@@ -1,0 +1,782 @@
+{
+  "schema_version": 1,
+  "status": "blocked_not_approved",
+  "status_code": "HOUSE_PRICE_PHASE_05B_PREFLIGHT_BLOCKED",
+  "parent_candidate_sha256": "b1cda2f74371062196f375a84532aa84d37ed747346a6d0a34b2d47af371829b",
+  "frozen_model_contract": {
+    "candidate_id": "catboost-optimized",
+    "family": "catboost",
+    "source_trial_number": 11,
+    "effective_hyperparameters": {
+      "loss_function": "RMSE",
+      "random_seed": 42,
+      "task_type": "CPU",
+      "thread_count": 4,
+      "allow_writing_files": false,
+      "verbose": false,
+      "use_best_model": false,
+      "cat_features": [
+        "property_type",
+        "city",
+        "city_location"
+      ],
+      "iterations": 700,
+      "depth": 8,
+      "learning_rate": 0.07169634321806775,
+      "l2_leaf_reg": 1.2922565471626069,
+      "random_strength": 0.011210933439550631
+    },
+    "model_library": "catboost",
+    "model_library_version": "1.2.10",
+    "representation": "native categorical Phase 03 DataFrame",
+    "feature_allowlist": [
+      "property_type",
+      "city",
+      "location",
+      "Area_in_Marla",
+      "baths",
+      "bedrooms"
+    ],
+    "categorical_features": [
+      "property_type",
+      "city",
+      "city_location"
+    ],
+    "target_transformation": "original",
+    "prediction_policy": {
+      "nonfinite": "reject",
+      "inverse_log_overflow": "reject",
+      "negative_original_scale": "clip_at_zero_and_report",
+      "upper_bound": null
+    }
+  },
+  "previous_environment": {
+    "python": "3.13.7",
+    "packages": {
+      "alembic": "1.20.1",
+      "asttokens": "3.0.2",
+      "attrs": "26.1.0",
+      "catboost": "1.2.10",
+      "cloudpickle": "3.1.3",
+      "colorama": "0.4.6",
+      "colorlog": "6.12.0",
+      "comm": "0.2.3",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "debugpy": "1.8.23",
+      "executing": "2.3.0",
+      "fastjsonschema": "2.22.3",
+      "fonttools": "4.69.1",
+      "graphviz": "0.21",
+      "ipykernel": "6.30.1",
+      "ipython": "9.19.1",
+      "ipython_pygments_lexers": "1.2.0",
+      "jedi": "0.20.2",
+      "joblib": "1.6.0",
+      "jsonschema": "4.26.0",
+      "jsonschema-specifications": "2025.9.1",
+      "jupyter_client": "8.10.0",
+      "jupyter_core": "5.9.1",
+      "kiwisolver": "1.5.1",
+      "Mako": "1.4.3",
+      "MarkupSafe": "3.0.4",
+      "matplotlib": "3.10.5",
+      "matplotlib-inline": "0.2.2",
+      "narwhals": "2.31.0",
+      "nbclient": "0.10.2",
+      "nbformat": "5.10.4",
+      "nest-asyncio": "1.6.0",
+      "numpy": "2.2.6",
+      "optuna": "4.8.0",
+      "packaging": "26.4",
+      "pandas": "2.3.1",
+      "parso": "0.8.8",
+      "pillow": "13.0.0",
+      "pip": "26.3.1",
+      "platformdirs": "4.16.0",
+      "plotly": "7.3.0",
+      "prompt_toolkit": "3.0.53",
+      "psutil": "7.2.2",
+      "pure_eval": "0.2.4",
+      "Pygments": "2.21.1",
+      "pyparsing": "3.3.4",
+      "python-dateutil": "4.0.0",
+      "pytz": "2026.6",
+      "PyYAML": "6.0.5",
+      "pyzmq": "27.3.0",
+      "referencing": "0.37.0",
+      "rpds-py": "2026.12.2",
+      "scikit-learn": "1.7.1",
+      "scipy": "1.18.1",
+      "seaborn": "0.13.2",
+      "six": "1.17.0",
+      "SQLAlchemy": "2.1.10",
+      "stack-data": "0.6.3",
+      "threadpoolctl": "3.8.0",
+      "tornado": "6.6.2",
+      "tqdm": "4.70.2",
+      "traitlets": "5.16.1",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "wcwidth": "0.9.6",
+      "xgboost-cpu": "3.3.0"
+    }
+  },
+  "candidate_environment": {
+    "python": "3.13.18",
+    "build": "3.13.18 (main, Dec 15 2026, 20:47:45) [MSC v.1944 64 bit (AMD64)]",
+    "os": "Windows",
+    "architecture": "AMD64",
+    "python_distribution": "Astral Python Build Standalone, managed by verified uv 0.14.0",
+    "managed_python_executable_sha256": "274dff0b8761e624c25141c8f3e9167dae2484cc7645055d367a277f58ce4557",
+    "managed_python_dll_sha256": "829b453a928dbe83750e99540556c8dcb64b05ea88831639ec037453b50513ec",
+    "resolved_packages": {
+      "alembic": "1.20.1",
+      "catboost": "1.2.10",
+      "cloudpickle": "3.1.3",
+      "colorama": "0.4.6",
+      "colorlog": "6.12.0",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "fonttools": "4.69.1",
+      "graphviz": "0.21",
+      "joblib": "1.6.0",
+      "kiwisolver": "1.5.1",
+      "mako": "1.4.3",
+      "markupsafe": "3.0.4",
+      "matplotlib": "3.10.5",
+      "narwhals": "2.31.0",
+      "numpy": "2.2.6",
+      "optuna": "4.8.0",
+      "packaging": "26.4",
+      "pandas": "2.3.1",
+      "pillow": "13.0.0",
+      "pip": "26.3.1",
+      "plotly": "7.3.0",
+      "pyparsing": "3.3.4",
+      "python-dateutil": "4.0.0",
+      "pytz": "2026.6",
+      "pyyaml": "6.0.5",
+      "scikit-learn": "1.10.0",
+      "scipy": "1.18.1",
+      "six": "1.17.0",
+      "sqlalchemy": "2.1.10",
+      "threadpoolctl": "3.8.0",
+      "tqdm": "4.70.2",
+      "typing-extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "xgboost-cpu": "3.3.0"
+    },
+    "wheel_sha256": {
+      "catboost": {
+        "filename": "catboost-1.2.10-cp313-cp313-win_amd64.whl",
+        "sha256": "5ede858e634d6d0f521bf6dd6fad9374f23d37049ee48e0779ccd2a372632cb1",
+        "matched_pypi_sha256": true
+      },
+      "numpy": {
+        "filename": "numpy-2.2.6-cp313-cp313-win_amd64.whl",
+        "sha256": "b0544343a702fa80c95ad5d3d608ea3599dd54d4632df855e4c8d24eb6ecfa1c",
+        "matched_pypi_sha256": true
+      },
+      "pandas": {
+        "filename": "pandas-2.3.1-cp313-cp313-win_amd64.whl",
+        "sha256": "1c78cf43c8fde236342a1cb2c34bcff89564a7bfed7e474ed2fffa6aed03a956",
+        "matched_pypi_sha256": true
+      },
+      "scikit-learn": {
+        "filename": "scikit_learn-1.10.0-cp313-cp313-win_amd64.whl",
+        "sha256": "ee623d5083aea0b0aad57f4e87bc31986323a3b8be2512e70ad52d23a27d1920",
+        "matched_pypi_sha256": true
+      },
+      "scipy": {
+        "filename": "scipy-1.18.1-cp313-cp313-win_amd64.whl",
+        "sha256": "559ed65f60c1af5a03f3912605a1b5114f522c7c32fb23c3376ae8f03219fe28",
+        "matched_pypi_sha256": true
+      },
+      "threadpoolctl": {
+        "filename": "threadpoolctl-3.8.0-py3-none-any.whl",
+        "sha256": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da",
+        "matched_pypi_sha256": true
+      },
+      "xgboost-cpu": {
+        "filename": "xgboost_cpu-3.3.0-py3-none-win_amd64.whl",
+        "sha256": "fcda9bb61c3104821bf4ce89673d99f97ca96e00034a377dce9bc202ea46fcce",
+        "matched_pypi_sha256": true
+      },
+      "optuna": {
+        "filename": "optuna-4.8.0-py3-none-any.whl",
+        "sha256": "c57a7682679c36bfc9bca0da430698179e513874074b71bebedb0334964ab930",
+        "matched_pypi_sha256": true
+      },
+      "alembic": {
+        "filename": "alembic-1.20.1-py3-none-any.whl",
+        "sha256": "9970712cfb81ea26c8658d378aaa5b8f6ff9146e5bb111d70497c164016cf598",
+        "matched_pypi_sha256": true
+      },
+      "cloudpickle": {
+        "filename": "cloudpickle-3.1.3-py3-none-any.whl",
+        "sha256": "1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb",
+        "matched_pypi_sha256": true
+      },
+      "colorama": {
+        "filename": "colorama-0.4.6-py2.py3-none-any.whl",
+        "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+        "matched_pypi_sha256": true
+      },
+      "colorlog": {
+        "filename": "colorlog-6.12.0-py3-none-any.whl",
+        "sha256": "30d392604e9110045a2c2aeefc27d7a017abbab63f3a8aee594eac0801df784e",
+        "matched_pypi_sha256": true
+      },
+      "contourpy": {
+        "filename": "contourpy-1.4.0-cp313-cp313-win_amd64.whl",
+        "sha256": "6507a016976a75a15aee47809a34605de6244ccc056e6164bf9fb14b27eecad4",
+        "matched_pypi_sha256": true
+      },
+      "cycler": {
+        "filename": "cycler-0.12.1-py3-none-any.whl",
+        "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+        "matched_pypi_sha256": true
+      },
+      "fonttools": {
+        "filename": "fonttools-4.69.1-cp313-cp313-win_amd64.whl",
+        "sha256": "a1dedfe496cf57d0ff5f3874aaa87f618a61062e39d9cb6a8b809b87a8fe2ee9",
+        "matched_pypi_sha256": true
+      },
+      "graphviz": {
+        "filename": "graphviz-0.21-py3-none-any.whl",
+        "sha256": "54f33de9f4f911d7e84e4191749cac8cc5653f815b06738c54db9a15ab8b1e42",
+        "matched_pypi_sha256": true
+      },
+      "joblib": {
+        "filename": "joblib-1.6.0-py3-none-any.whl",
+        "sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+        "matched_pypi_sha256": true
+      },
+      "kiwisolver": {
+        "filename": "kiwisolver-1.5.1-cp313-cp313-win_amd64.whl",
+        "sha256": "dc23390afe9f4ef9ac3bcc72a03a56eebbde03f4c571a32cb38f859cff9a6524",
+        "matched_pypi_sha256": true
+      },
+      "mako": {
+        "filename": "mako-1.4.3-py3-none-any.whl",
+        "sha256": "723296007c870bfd6b3f0c3230dba7198096e5269297ebf5e4eff9e7ffa39d4f",
+        "matched_pypi_sha256": true
+      },
+      "markupsafe": {
+        "filename": "markupsafe-3.0.4-cp313-cp313-win_amd64.whl",
+        "sha256": "1f1f9477e174582b0a1b583d60b66e1f2cf5d3fe12cee985e4aedf44766600e5",
+        "matched_pypi_sha256": true
+      },
+      "matplotlib": {
+        "filename": "matplotlib-3.10.5-cp313-cp313-win_amd64.whl",
+        "sha256": "07442d2692c9bd1cceaa4afb4bbe5b57b98a7599de4dabfcca92d3eea70f9ebe",
+        "matched_pypi_sha256": true
+      },
+      "narwhals": {
+        "filename": "narwhals-2.31.0-py3-none-any.whl",
+        "sha256": "0c24d825592f8dee23e9fc869d7a129456481f6e7708def3091d04f68efafde6",
+        "matched_pypi_sha256": true
+      },
+      "packaging": {
+        "filename": "packaging-26.4-py3-none-any.whl",
+        "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+        "matched_pypi_sha256": true
+      },
+      "pillow": {
+        "filename": "pillow-13.0.0-cp313-cp313-win_amd64.whl",
+        "sha256": "9dda0788a9932776a75d8bcc020076edc308ce2508b51f6739a45e3158b3fc42",
+        "matched_pypi_sha256": true
+      },
+      "plotly": {
+        "filename": "plotly-7.3.0-py3-none-any.whl",
+        "sha256": "b8f1723ead232c788fd26f1d49d2635d99f0040fc3b4a2544c4d90c490af6e95",
+        "matched_pypi_sha256": true
+      },
+      "pyparsing": {
+        "filename": "pyparsing-3.3.4-py3-none-any.whl",
+        "sha256": "908d480b884e4c8418067f47abf4c4a90ac920b2b4e9436d6ca18080337b2dac",
+        "matched_pypi_sha256": true
+      },
+      "python-dateutil": {
+        "filename": "python_dateutil-4.0.0-py3-none-any.whl",
+        "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+        "matched_pypi_sha256": true
+      },
+      "pytz": {
+        "filename": "pytz-2026.6-py2.py3-none-any.whl",
+        "sha256": "7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3",
+        "matched_pypi_sha256": true
+      },
+      "pyyaml": {
+        "filename": "pyyaml-6.0.5-cp313-cp313-win_amd64.whl",
+        "sha256": "3070a496f8da53a60a49c809704bb9114f12ddada9eac7c5adabf7b41dd62230",
+        "matched_pypi_sha256": true
+      },
+      "six": {
+        "filename": "six-1.17.0-py2.py3-none-any.whl",
+        "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+        "matched_pypi_sha256": true
+      },
+      "sqlalchemy": {
+        "filename": "sqlalchemy-2.1.10-cp313-cp313-win_amd64.whl",
+        "sha256": "da096e6bac5e7bf9c4c6cf058515759c040873d3dceb5be80290077d00ce80f3",
+        "matched_pypi_sha256": true
+      },
+      "tqdm": {
+        "filename": "tqdm-4.70.2-py3-none-any.whl",
+        "sha256": "5420da0446299e28e4ffacbf567e78f76c304202c830ce2d8333284137ec592e",
+        "matched_pypi_sha256": true
+      },
+      "typing-extensions": {
+        "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+        "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+        "matched_pypi_sha256": true
+      },
+      "tzdata": {
+        "filename": "tzdata-2026.6-py2.py3-none-any.whl",
+        "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+        "matched_pypi_sha256": true
+      },
+      "pip": {
+        "filename": "pip-26.3.1-py3-none-any.whl",
+        "sha256": "5a08f47025d7d2502ca1434017098ba9ad26ab253cbfde8065aa4accc0d22afb",
+        "matched_pypi_sha256": true,
+        "source": "CPython ensurepip bundled wheel"
+      }
+    },
+    "candidate_requirements_sha256": "2895b1f82d75358652786930ab13b9fdc284ebadd3e7bb8bea5ba4d606b9f722",
+    "hash_locked_requirements_sha256": "c0064e0df74bd7b6b84adffb56c2fd355acb691d8da9517c54ce2a00f2d24597",
+    "fingerprint_sha256": "8ce65062a3a0f724594819ed485a09483ad96c53341d74fb921ef7df645d42fa",
+    "isolated": true,
+    "pip_check": "No broken requirements found.",
+    "installed_record_hashes_verified": {
+      "alembic": 105,
+      "catboost": 50,
+      "cloudpickle": 8,
+      "colorama": 18,
+      "colorlog": 11,
+      "contourpy": 26,
+      "cycler": 8,
+      "fonttools": 389,
+      "graphviz": 39,
+      "joblib": 142,
+      "kiwisolver": 11,
+      "mako": 41,
+      "markupsafe": 12,
+      "matplotlib": 595,
+      "narwhals": 176,
+      "numpy": 899,
+      "optuna": 232,
+      "packaging": 30,
+      "pandas": 1560,
+      "pillow": 121,
+      "pip": 517,
+      "plotly": 1583,
+      "pyparsing": 24,
+      "python-dateutil": 27,
+      "pytz": 617,
+      "pyyaml": 25,
+      "scikit-learn": 1079,
+      "scipy": 1536,
+      "six": 7,
+      "sqlalchemy": 277,
+      "threadpoolctl": 6,
+      "tqdm": 41,
+      "typing-extensions": 6,
+      "tzdata": 634,
+      "xgboost-cpu": 60
+    }
+  },
+  "dependency_changes": {
+    "python": {
+      "approved": "3.13.7",
+      "candidate": "3.13.18",
+      "reason": "Use a newer security patch level within CPython 3.13."
+    },
+    "packages_with_changed_versions": {
+      "scikit-learn": {
+        "old": "1.7.1",
+        "candidate": "1.10.0"
+      }
+    },
+    "scikit_learn_reason": "Use a release in the upstream security support window and test the frozen data and model contracts.",
+    "removed_from_candidate": [
+      "asttokens",
+      "attrs",
+      "comm",
+      "debugpy",
+      "executing",
+      "fastjsonschema",
+      "ipykernel",
+      "ipython",
+      "ipython-pygments-lexers",
+      "jedi",
+      "jsonschema",
+      "jsonschema-specifications",
+      "jupyter-client",
+      "jupyter-core",
+      "matplotlib-inline",
+      "nbclient",
+      "nbformat",
+      "nest-asyncio",
+      "parso",
+      "platformdirs",
+      "prompt-toolkit",
+      "psutil",
+      "pure-eval",
+      "pygments",
+      "pyzmq",
+      "referencing",
+      "rpds-py",
+      "seaborn",
+      "stack-data",
+      "tornado",
+      "traitlets",
+      "wcwidth"
+    ],
+    "removal_reason": "Reduce the evaluation environment to the CLI, numeric and model libraries, and test dependencies. Retain notebook tools in the historical environment.",
+    "added_to_candidate": [],
+    "versions_preserved": {
+      "catboost": "1.2.10",
+      "numpy": "2.2.6",
+      "optuna": "4.8.0",
+      "pandas": "2.3.1",
+      "pillow": "13.0.0",
+      "scipy": "1.18.1",
+      "xgboost-cpu": "3.3.0"
+    }
+  },
+  "source_code_sha256": {
+    "src/optimization.py": "7e15dbd5e1dab36c941a1e4075216a6800b976ea61c51b6bd8914210b04c5176",
+    "src/benchmark.py": "69dd356fd3d8c8ea5ca7debec780898cf28f2bb66d930cc5c33effe07fb0e58a",
+    "src/evaluation.py": "ff6c108d659187ee550290f06a745b24c47c61c81da731be9901b8871bc00e75",
+    "src/data.py": "478ad1cb7605a960481118671450db9dd4a816cfc1bc6956ffb373c96b155831",
+    "src/preprocessing_validation.py": "863a2121daab163c79ed5d1e3b2503e27bb7f912400eb0fdd4e6d294a43f616f",
+    "src/preprocessing.py": "73dc4330809347a75a4f658bd23f483503eb312f006545551d4e5d2dc9233c5b",
+    "src/split.py": "d56c008b4d362a1d26d0a0526b4d1dd6b658ba36f7dcc49c58f456997e175c17",
+    "src/environment_preflight.py": "610ddd1fbe2b5dfea8078100c96924194e555d3a3166e9fb63eda6c3d209b541"
+  },
+  "dataset_sha256": "ec39691461232eefd60cf32e3b72db166eb08cedebd0fbf8b748dc05d1b54ba8",
+  "approved_split_id": "group-holdout-v1-9d6d76f971fd588e3fe3cf55ef2b4130d676430ca401ce1bdc247c1d65874476",
+  "configuration_sha256": {
+    "config/benchmark_phase04.json": "659cb0e5c726178846d187f62e387cf72674930aac895d2c31f5f491a046b670",
+    "config/optimization_phase05.json": "7c27ebbd75ce4047473e27a83b84c9744f0daccf09c8ffa4d25b9fd178374e29",
+    "config/final_candidate.json": "b1cda2f74371062196f375a84532aa84d37ed747346a6d0a34b2d47af371829b"
+  },
+  "development_regression": {
+    "split": {
+      "old_split": {
+        "dataset_sha256": "ec39691461232eefd60cf32e3b72db166eb08cedebd0fbf8b748dc05d1b54ba8",
+        "split_id": "group-holdout-v1-9d6d76f971fd588e3fe3cf55ef2b4130d676430ca401ce1bdc247c1d65874476",
+        "raw_rows": 99499,
+        "analysis_rows": 43566,
+        "total_groups": 21708,
+        "development_rows": 34634,
+        "holdout_rows": 8932,
+        "development_groups": 17366,
+        "holdout_groups": 4342,
+        "development_holdout_overlap": 0,
+        "folds": [
+          {
+            "fold": 1,
+            "validation_rows": 6927,
+            "validation_groups": 3471
+          },
+          {
+            "fold": 2,
+            "validation_rows": 6927,
+            "validation_groups": 3474
+          },
+          {
+            "fold": 3,
+            "validation_rows": 6927,
+            "validation_groups": 3474
+          },
+          {
+            "fold": 4,
+            "validation_rows": 6927,
+            "validation_groups": 3474
+          },
+          {
+            "fold": 5,
+            "validation_rows": 6926,
+            "validation_groups": 3473
+          }
+        ],
+        "approved_split_matches": true
+      },
+      "candidate_split": {
+        "dataset_sha256": "ec39691461232eefd60cf32e3b72db166eb08cedebd0fbf8b748dc05d1b54ba8",
+        "split_id": "group-holdout-v1-b51ee49bb604e145889307d30af68d3e50e46af5dfcba9c0aee11bceaa3947cc",
+        "raw_rows": 99499,
+        "analysis_rows": 43566,
+        "total_groups": 21708,
+        "development_rows": 34634,
+        "holdout_rows": 8932,
+        "development_groups": 17366,
+        "holdout_groups": 4342,
+        "development_holdout_overlap": 0,
+        "folds": [
+          {
+            "fold": 1,
+            "validation_rows": 6927,
+            "validation_groups": 3471
+          },
+          {
+            "fold": 2,
+            "validation_rows": 6927,
+            "validation_groups": 3474
+          },
+          {
+            "fold": 3,
+            "validation_rows": 6927,
+            "validation_groups": 3474
+          },
+          {
+            "fold": 4,
+            "validation_rows": 6927,
+            "validation_groups": 3474
+          },
+          {
+            "fold": 5,
+            "validation_rows": 6926,
+            "validation_groups": 3473
+          }
+        ],
+        "approved_split_matches": false
+      },
+      "full_assignment_parity": {
+        "exactly_equal_arrays": 3,
+        "max_absolute_numeric_difference": 0.0,
+        "differences": [
+          {
+            "field": "fold",
+            "mismatched_values": 26338
+          }
+        ],
+        "passed": false
+      },
+      "split_passed": false
+    },
+    "development_rows_moved": 26338,
+    "development_groups_moved": 13755,
+    "split_change_reason": "GroupKFold stable sorting for equal-size groups in scikit-learn 1.10.0; absent in 1.7.1.",
+    "synthetic_preprocessing_passed": true,
+    "real_development_preprocessing_status": "not_run_split_gate",
+    "approved_environment_replay": [
+      {
+        "id": "catboost-optimized",
+        "folds_checked": 5,
+        "pooled_metrics": {
+          "mae": 2736000.0294125285,
+          "rmse": 4131813.234993436,
+          "median_absolute_error": 1752941.926722763,
+          "r2": 0.8238463367962007,
+          "log_rmse": 0.4660426647045758,
+          "p90_absolute_error": 6339839.629169296,
+          "median_signed_error": -223621.35232267063,
+          "negative_count": 12,
+          "negative_rate": 0.00034648033724086157,
+          "mae_before_clip": 2736159.376826306,
+          "underprediction_rate": 0.4610498354218398,
+          "overprediction_rate": 0.5389501645781601
+        },
+        "archived_pooled_and_fold_metrics_exact": true
+      },
+      {
+        "id": "xgboost-optimized",
+        "folds_checked": 5,
+        "pooled_metrics": {
+          "mae": 2758065.793387188,
+          "rmse": 4175008.602321501,
+          "median_absolute_error": 1757009.25,
+          "r2": 0.8201439449436401,
+          "log_rmse": 0.5058705552090959,
+          "p90_absolute_error": 6350111.600000001,
+          "median_signed_error": -184902.5,
+          "negative_count": 16,
+          "negative_rate": 0.00046197378298781544,
+          "mae_before_clip": 2758472.5183307496,
+          "underprediction_rate": 0.4667956343477508,
+          "overprediction_rate": 0.5332043656522493
+        },
+        "archived_pooled_and_fold_metrics_exact": true
+      },
+      {
+        "id": "E08",
+        "folds_checked": 5,
+        "pooled_metrics": {
+          "mae": 2912022.588635666,
+          "rmse": 4335056.514584654,
+          "median_absolute_error": 1891034.4024657821,
+          "r2": 0.8060901630034605,
+          "log_rmse": 0.3894733088034917,
+          "p90_absolute_error": 6773898.109922061,
+          "median_signed_error": -298121.93255722476,
+          "negative_count": 0,
+          "negative_rate": 0.0,
+          "mae_before_clip": null,
+          "underprediction_rate": 0.45036669169024657,
+          "overprediction_rate": 0.5496333083097534
+        },
+        "archived_pooled_and_fold_metrics_exact": true
+      },
+      {
+        "id": "E06",
+        "folds_checked": 5,
+        "pooled_metrics": {
+          "mae": 3059533.026808916,
+          "rmse": 4458422.324420512,
+          "median_absolute_error": 2045021.0,
+          "r2": 0.7948966643607098,
+          "log_rmse": 0.4090748083549191,
+          "p90_absolute_error": 6959246.25,
+          "median_signed_error": -338933.0,
+          "negative_count": 0,
+          "negative_rate": 0.0,
+          "mae_before_clip": null,
+          "underprediction_rate": 0.44958711093145465,
+          "overprediction_rate": 0.5504128890685454
+        },
+        "archived_pooled_and_fold_metrics_exact": true
+      }
+    ],
+    "candidate_environment_oof": null,
+    "metrics_tolerance": {
+      "relative": 1e-06,
+      "absolute_price_units": 1,
+      "absolute_dimensionless": 1e-08
+    }
+  },
+  "prediction_parity": {
+    "status": "not_run_split_gate",
+    "approved_environment_oof_rows_per_model": 34634,
+    "candidate_environment_oof_rows": 0,
+    "row_comparison": "abs(old - candidate) <= max(1, 1e-6 * max(abs(old), abs(candidate)))",
+    "compare_aligned_by": "development export row index",
+    "negative_prediction_decision_must_match": true,
+    "exact_match_count": null,
+    "maximum_absolute_difference": null,
+    "outside_tolerance_count": null,
+    "clipping_decision_mismatch_count": null
+  },
+  "candidate_ranking_verification": {
+    "archived_by_pooled_oof_mae": [
+      "catboost-optimized",
+      "xgboost-optimized",
+      "E08",
+      "E06"
+    ],
+    "approved_environment_by_pooled_oof_mae": [
+      "catboost-optimized",
+      "xgboost-optimized",
+      "E08",
+      "E06"
+    ],
+    "candidate_environment_by_pooled_oof_mae": null,
+    "candidate_status": "not_run_split_gate",
+    "frozen_candidate_id": "catboost-optimized"
+  },
+  "security_findings": {
+    "phase05a_historical": {
+      "checked_utc": "2026-12-29T18:11:40.193231+00:00",
+      "source": "PyPI JSON API exact distribution versions / Python Packaging Advisory Database",
+      "total_distributions": 67,
+      "query_errors": 0,
+      "findings": 1,
+      "affected_distributions": [
+        {
+          "distribution": "pillow",
+          "version": "13.0.0",
+          "advisories": [
+            {
+              "id": "GHSA-rr9w-vmjp-9cg9",
+              "aliases": [
+                "CVE-2026-137940"
+              ],
+              "fixed_in": [],
+              "link": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9"
+            }
+          ]
+        }
+      ]
+    },
+    "approved_environment_refreshed": {
+      "checked_utc": "2026-12-29T19:25:24.232209+00:00",
+      "source": "PyPI JSON API / Packaging Advisory Database",
+      "total_distributions": 67,
+      "query_errors": 0,
+      "findings": 1,
+      "affected_distributions": [
+        {
+          "distribution": "pillow",
+          "version": "13.0.0",
+          "advisories": [
+            {
+              "id": "GHSA-rr9w-vmjp-9cg9",
+              "aliases": [
+                "CVE-2026-137940"
+              ],
+              "fixed_in": [],
+              "link": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9"
+            }
+          ]
+        }
+      ]
+    },
+    "candidate_environment": {
+      "checked_utc": "2026-12-29T19:25:24.232209+00:00",
+      "source": "PyPI JSON API / Packaging Advisory Database",
+      "total_distributions": 35,
+      "query_errors": 0,
+      "findings": 1,
+      "affected_distributions": [
+        {
+          "distribution": "pillow",
+          "version": "13.0.0",
+          "advisories": [
+            {
+              "id": "GHSA-rr9w-vmjp-9cg9",
+              "aliases": [
+                "CVE-2026-137940"
+              ],
+              "fixed_in": [],
+              "link": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "residual_risk_acceptance": {
+    "required_before_holdout": true,
+    "pillow": {
+      "id": "GHSA-rr9w-vmjp-9cg9",
+      "alias": "CVE-2026-137940",
+      "dependency_path": [
+        "catboost",
+        "matplotlib",
+        "pillow"
+      ],
+      "published_patched_release_found": false,
+      "conditions": [
+        "Run only with the hash-verified CSV in the isolated evaluation environment.",
+        "Exclude user-supplied images, ImageMath operations and notebooks from the evaluator.",
+        "Reassess before holdout, before adding image functionality and when a patched wheel is published."
+      ]
+    },
+    "scope": "PyPI exact-version advisories. Host OS, native libraries and unpublished issues require separate review."
+  },
+  "approval_requirements": [
+    "An independent decision must authorize any compatibility change around frozen split loading.",
+    "The original approved dataset, exact partition and fold assignments, model contract and seed must remain fixed.",
+    "Real-development preprocessing and all four OOF, clipping and row-level parity gates must pass.",
+    "Review and approve candidate, environment and source fingerprints and accept residual risks before authorizing holdout."
+  ],
+  "environment_proposal_fingerprint": {
+    "algorithm": "SHA-256",
+    "canonicalization": "UTF-8 sorted JSON, separators comma and colon, no ASCII escaping, excludes environment_proposal_fingerprint",
+    "sha256": "c86fcb5aa567b3a67b88420509b75c3622d8783f82771c4956b8492b6c78f0c7"
+  }
+}

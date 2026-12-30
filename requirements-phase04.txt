@@ -1,0 +1,5 @@
+# Windows/Linux x86-64 CPU benchmark. Phase 02/03 pins are unchanged.
+-r requirements-phase03.txt
+xgboost-cpu==3.3.0
+catboost==1.2.10
+threadpoolctl==3.8.0

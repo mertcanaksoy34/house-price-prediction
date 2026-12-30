@@ -1,0 +1,228 @@
+{
+  "protocol_version": "phase04-v1",
+  "seed": 42,
+  "folds": 5,
+  "data_sha256": "ec39691461232eefd60cf32e3b72db166eb08cedebd0fbf8b748dc05d1b54ba8",
+  "split_id": "group-holdout-v1-9d6d76f971fd588e3fe3cf55ef2b4130d676430ca401ce1bdc247c1d65874476",
+  "primary_metric": "pooled_oof_mae",
+  "metrics": [
+    "mae",
+    "rmse",
+    "median_absolute_error",
+    "r2",
+    "log_rmse",
+    "p90_absolute_error",
+    "median_signed_error"
+  ],
+  "prediction_policy": {
+    "nonfinite": "reject",
+    "inverse_log_overflow": "reject",
+    "negative_original_scale": "clip_at_zero_and_report",
+    "upper_bound": null
+  },
+  "resources": {
+    "device": "cpu",
+    "blas_threads": 1,
+    "xgboost_max_dense_bytes": 201326592,
+    "execution": "sequential experiments and folds"
+  },
+  "diagnostics": {
+    "price_band_upper_edges": [
+      5000000,
+      10000000,
+      20000000,
+      30000000
+    ],
+    "area_band_upper_edges": [
+      3,
+      5,
+      10,
+      20
+    ],
+    "large_profile_min_rows": 5
+  },
+  "experiments": [
+    {
+      "id": "E01",
+      "model": "Global Median",
+      "family": "global_median",
+      "feature_representation": "none",
+      "preprocessing": "none",
+      "target": "original",
+      "seed": null,
+      "threads": 1,
+      "params": {}
+    },
+    {
+      "id": "E02",
+      "model": "Geographic Median",
+      "family": "geographic_median",
+      "feature_representation": "normalized categoricals",
+      "preprocessing": "deterministic Phase 03 normalization",
+      "target": "original",
+      "seed": null,
+      "threads": 1,
+      "params": {
+        "min_training_groups": 5,
+        "levels": [
+          [
+            "city_location",
+            "property_type"
+          ],
+          [
+            "city",
+            "property_type"
+          ],
+          [
+            "property_type"
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "E03",
+      "model": "Ridge Regression",
+      "family": "ridge",
+      "feature_representation": "CSR one-hot",
+      "preprocessing": "Phase 03 scaled numeric",
+      "target": "original",
+      "seed": null,
+      "threads": 1,
+      "params": {
+        "alpha": 1.0,
+        "solver": "lsqr"
+      }
+    },
+    {
+      "id": "E04",
+      "model": "Ridge Regression",
+      "family": "ridge",
+      "feature_representation": "CSR one-hot",
+      "preprocessing": "Phase 03 scaled numeric",
+      "target": "log1p",
+      "seed": null,
+      "threads": 1,
+      "params": {
+        "alpha": 1.0,
+        "solver": "lsqr"
+      }
+    },
+    {
+      "id": "E05",
+      "model": "Random Forest",
+      "family": "random_forest",
+      "feature_representation": "CSR one-hot",
+      "preprocessing": "Phase 03 unscaled numeric",
+      "target": "original",
+      "seed": 42,
+      "threads": 4,
+      "params": {
+        "n_estimators": 120,
+        "max_depth": 18,
+        "min_samples_leaf": 3,
+        "max_features": 0.5,
+        "random_state": 42,
+        "n_jobs": 4
+      }
+    },
+    {
+      "id": "E06",
+      "model": "XGBoost",
+      "family": "xgboost",
+      "feature_representation": "dense float32 one-hot, NaN missing sentinel",
+      "preprocessing": "Phase 03 unscaled numeric",
+      "target": "original",
+      "seed": 42,
+      "threads": 4,
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "tree_method": "hist",
+        "random_state": 42,
+        "n_jobs": 4,
+        "device": "cpu"
+      }
+    },
+    {
+      "id": "E07",
+      "model": "XGBoost",
+      "family": "xgboost",
+      "feature_representation": "dense float32 one-hot, NaN missing sentinel",
+      "preprocessing": "Phase 03 unscaled numeric",
+      "target": "log1p",
+      "seed": 42,
+      "threads": 4,
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "tree_method": "hist",
+        "random_state": 42,
+        "n_jobs": 4,
+        "device": "cpu"
+      }
+    },
+    {
+      "id": "E08",
+      "model": "CatBoost",
+      "family": "catboost",
+      "feature_representation": "native categorical DataFrame",
+      "preprocessing": "Phase 03 normalization and numeric validation",
+      "target": "original",
+      "seed": 42,
+      "threads": 4,
+      "params": {
+        "iterations": 400,
+        "depth": 6,
+        "learning_rate": 0.05,
+        "loss_function": "RMSE",
+        "random_seed": 42,
+        "allow_writing_files": false,
+        "verbose": false,
+        "thread_count": 4,
+        "task_type": "CPU",
+        "use_best_model": false,
+        "cat_features": [
+          "property_type",
+          "city",
+          "city_location"
+        ]
+      }
+    },
+    {
+      "id": "E09",
+      "model": "CatBoost",
+      "family": "catboost",
+      "feature_representation": "native categorical DataFrame",
+      "preprocessing": "Phase 03 normalization and numeric validation",
+      "target": "log1p",
+      "seed": 42,
+      "threads": 4,
+      "params": {
+        "iterations": 400,
+        "depth": 6,
+        "learning_rate": 0.05,
+        "loss_function": "RMSE",
+        "random_seed": 42,
+        "allow_writing_files": false,
+        "verbose": false,
+        "thread_count": 4,
+        "task_type": "CPU",
+        "use_best_model": false,
+        "cat_features": [
+          "property_type",
+          "city",
+          "city_location"
+        ]
+      }
+    }
+  ]
+}

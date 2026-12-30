@@ -1,0 +1,159 @@
+{
+  "version": "phase05a-v1",
+  "dataset_sha256": "ec39691461232eefd60cf32e3b72db166eb08cedebd0fbf8b748dc05d1b54ba8",
+  "split_id": "group-holdout-v1-9d6d76f971fd588e3fe3cf55ef2b4130d676430ca401ce1bdc247c1d65874476",
+  "phase04_protocol_sha256": "659cb0e5c726178846d187f62e387cf72674930aac895d2c31f5f491a046b670",
+  "phase04_results_sha256": "b9f9deda7fdecbcdda5fdc75e35c0d7d8a42acc7d6642df76fb95bb67ef6932e",
+  "folds": 5,
+  "development_rows": 34634,
+  "random_seed": 42,
+  "target": "original",
+  "objective": "pooled_oof_mae",
+  "direction": "minimize",
+  "sampler": {
+    "name": "TPESampler",
+    "seed": 42,
+    "n_startup_trials": 10
+  },
+  "pruner": "NopPruner",
+  "n_jobs": 1,
+  "prediction_policy": {
+    "nonfinite": "reject",
+    "inverse_log_overflow": "reject",
+    "negative_original_scale": "clip_at_zero_and_report",
+    "upper_bound": null
+  },
+  "reference_tolerance": {
+    "relative": 0.000001,
+    "absolute_price_units": 1,
+    "absolute_dimensionless": 1e-8
+  },
+  "resources": {
+    "device": "cpu",
+    "estimator_threads": 4,
+    "blas_threads": 1,
+    "xgboost_max_dense_bytes": 201326592,
+    "fold_cache_max_bytes": 134217728,
+    "execution": "sequential studies, trials and folds"
+  },
+  "selection": {
+    "primary": "pooled_oof_mae",
+    "equivalence_tolerance": "reference_tolerance",
+    "tie_breakers": [
+      "native categorical before dense one-hot",
+      "smaller trees_times_2_to_depth upper bound",
+      "original before optimized if the cost is also equivalent",
+      "candidate ID"
+    ]
+  },
+  "families": {
+    "catboost": {
+      "reference": "E08",
+      "trials": 12,
+      "representation": "native categorical Phase 03 DataFrame",
+      "fixed": {
+        "loss_function": "RMSE",
+        "random_seed": 42,
+        "task_type": "CPU",
+        "thread_count": 4,
+        "allow_writing_files": false,
+        "verbose": false,
+        "use_best_model": false,
+        "cat_features": [
+          "property_type",
+          "city",
+          "city_location"
+        ]
+      },
+      "search": {
+        "iterations": {
+          "type": "int",
+          "low": 200,
+          "high": 700,
+          "step": 100
+        },
+        "depth": {
+          "type": "int",
+          "low": 4,
+          "high": 8,
+          "step": 1
+        },
+        "learning_rate": {
+          "type": "float",
+          "low": 0.02,
+          "high": 0.12,
+          "log": true
+        },
+        "l2_leaf_reg": {
+          "type": "float",
+          "low": 1,
+          "high": 20,
+          "log": true
+        },
+        "random_strength": {
+          "type": "float",
+          "low": 0,
+          "high": 3,
+          "log": false
+        }
+      }
+    },
+    "xgboost": {
+      "reference": "E06",
+      "trials": 12,
+      "representation": "dense float32 Phase 03 one-hot, NaN missing sentinel",
+      "fixed": {
+        "objective": "reg:squarederror",
+        "tree_method": "hist",
+        "random_state": 42,
+        "n_jobs": 4,
+        "device": "cpu",
+        "missing": "NaN"
+      },
+      "search": {
+        "n_estimators": {
+          "type": "int",
+          "low": 200,
+          "high": 700,
+          "step": 100
+        },
+        "max_depth": {
+          "type": "int",
+          "low": 3,
+          "high": 8,
+          "step": 1
+        },
+        "learning_rate": {
+          "type": "float",
+          "low": 0.02,
+          "high": 0.12,
+          "log": true
+        },
+        "min_child_weight": {
+          "type": "float",
+          "low": 1,
+          "high": 12,
+          "log": true
+        },
+        "subsample": {
+          "type": "float",
+          "low": 0.7,
+          "high": 1,
+          "log": false
+        },
+        "colsample_bytree": {
+          "type": "float",
+          "low": 0.6,
+          "high": 1,
+          "log": false
+        },
+        "reg_lambda": {
+          "type": "float",
+          "low": 0.5,
+          "high": 15,
+          "log": true
+        }
+      }
+    }
+  }
+}
