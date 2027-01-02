@@ -1,0 +1,24 @@
+# Preserve the LF bytes used by the approved SHA-256 records and review inputs.
+/config/benchmark_phase04.json text eol=lf
+/config/final_candidate.json text eol=lf
+/config/final_candidate_environment_proposal.json text eol=lf
+/config/final_candidate_environment_proposal_v2.json text eol=lf
+/config/final_holdout_phase05b.json text eol=lf
+/config/optimization_phase05.json text eol=lf
+/docs/phase05b_evaluation_plan.md text eol=lf
+/docs/phase05b_evaluation_plan_v2.md text eol=lf
+/reports/final_holdout.json text eol=lf
+/reports/holdout_segments.json text eol=lf
+/requirements-phase05b-candidate.txt text eol=lf
+/src/benchmark.py text eol=lf
+/src/data.py text eol=lf
+/src/environment_preflight.py text eol=lf
+/src/evaluation.py text eol=lf
+/src/final_holdout.py text eol=lf
+/src/frozen_split_manifest.py text eol=lf
+/src/frozen_split_preflight.py text eol=lf
+/src/optimization.py text eol=lf
+/src/preprocessing.py text eol=lf
+/src/preprocessing_validation.py text eol=lf
+/src/scaler_dtype_preflight.py text eol=lf
+/src/split.py text eol=lf
